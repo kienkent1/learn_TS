@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "outDir": "js",
+        "target": "ES6",
+        "module": "esnext",
+         "sourceMap": true, //debug code ts trong trình duyệt
+         "skipLibCheck": true,       // Bỏ qua việc kiểm tra kiểu của các file .d.ts từ thư viện
+        "removeComments": false, // Giữ lại comment trong quá trình biên dịch
+        //"esModuleInterop": true //dùng được import nếu module là commonjs
+    }
+}
